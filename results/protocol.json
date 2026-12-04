@@ -1,0 +1,24 @@
+{
+  "seed": 481,
+  "best_epoch": 13,
+  "epochs": 20,
+  "threads": 6,
+  "pad_shape": [
+    44,
+    60,
+    48
+  ],
+  "labels": {
+    "0": "background",
+    "1": "Anterior",
+    "2": "Posterior"
+  },
+  "python": "3.12.16",
+  "torch": "2.7.1+cpu",
+  "monai": "1.5.1",
+  "counts": {
+    "train": 183,
+    "val": 38,
+    "test": 39
+  }
+}
